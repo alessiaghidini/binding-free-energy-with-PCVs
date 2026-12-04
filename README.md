@@ -82,11 +82,3 @@ If you use this notebook, please cite:
 }
 ```
 
-## Contact
-
-- Benoît Roux — roux@uchicago.edu
-- Andrea Cavalli — andrea.cavalli@epfl.ch
-
-## License
-
-[MIT](LICENSE)

@@ -6,7 +6,7 @@ Analysis notebook for:
 
 The notebook computes the absolute binding free energy of the trypsin–benzamidine complex with the path collective variable (PCV) framework of Ghidini, Cavalli, Roux, *J. Phys. Chem. B* 2025, 129, 6805–6816. It covers every contribution, from the PMF along the path to the final ΔG°<sub>b</sub>. It compares four enhanced sampling methods (US, WTMetaD, eABF, SMD) and three conventions (PCV-ep, PCV-int-site, PCV-int-states).
 
-> **Note:** the simulation data are **not** included in this repository. The notebook is shown with all outputs, figures and tables precomputed, so you can follow every step. Input files are available from the corresponding authors on request (see [Data availability](#data-availability)).
+> **Note:** the simulation data are **not** included in this repository. The notebook is shown with all outputs, figures and tables precomputed, so you can follow every step. Input files are available from the corresponding authors on request.
 
 ## Method
 

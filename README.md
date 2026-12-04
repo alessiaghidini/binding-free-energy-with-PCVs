@@ -39,19 +39,12 @@ and the three conventions differ only in how the bound and unbound states are re
 
 Each MD contribution is reported with its block-averaged SEM, 95% confidence interval and convergence time. The uncertainties of the PMF term are those of Table 2 of the paper.
 
-## Requirements
-
-- Python ≥ 3.9
-- numpy, scipy, pandas, matplotlib, jupyter
-
-```bash
-pip install numpy scipy pandas matplotlib jupyter
-```
 
 ## Usage
 
-1. Request the input files (see below) and place them as listed in the **Parameters** cell of the notebook (`data_files`, `pmf_s_files`, `pmf_zeta_files`).
-2. Open `binding-free-energy-with-pcv.ipynb` and run **Kernel → Restart & Run All**.
+This notebook uses as input files the COLVAR files and PMFs from the simulations described in the manuscript.
+You can perform this simulations for your system by following the manuscript.
+
 
 All analysis choices (integration regions, bin widths, number of blocks, convergence tolerance) are set in the **Parameters** cell. Figures are written to `plots/`.
 
